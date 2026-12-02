@@ -1,0 +1,6 @@
+---
+name: tech-debt-remediation
+description: Transformer un audit validé en backlog de remédiation technique priorisé, lots, dépendances, critères d'acceptation, stratégie de validation et rollback.
+---
+# Plan de remédiation
+Lire [protocole audit](../tech-debt-audit/references/protocole.md), [formats](../tech-debt-report/references/formats.md) et [estimation](../tech-debt-estimation/references/methode.md). Ne traiter que les constats confirmés; créer des spikes séparés pour les UNKNOWN à risque. Regrouper par cause et livrable sans double comptage. Séparer correctifs urgents, quick wins, stabilisation, migrations structurelles. Prioriser P0/P1 avant l'optimisation rendement/effort; tenir compte du graphe de dépendances, capacité et fenêtres de livraison. Pour chaque lot : IDs sources, responsable pressenti (rôle, pas de nom inventé), prérequis, fichiers à toucher, étapes, tests de non-régression, critères mesurables, stratégie de migration/rollback, risques résiduels et estimation par phase. Pour un changement d'API/BDD privilégier déploiement rétrocompatible et stratégie expand/contract si pertinente. Ne pas corriger le code; aucune création de ticket externe. Produire un plan réaliste même si une partie de l'audit est incomplète.

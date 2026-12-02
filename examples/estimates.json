@@ -1,0 +1,113 @@
+{
+  "hours_per_day": 7,
+  "lots": [
+    {
+      "id": "L-01",
+      "kind": "correction",
+      "findings": [
+        "TD-api-001"
+      ],
+      "depends_on": [],
+      "phases": {
+        "analysis": [
+          2,
+          4,
+          6
+        ],
+        "implementation": [
+          4,
+          8,
+          12
+        ],
+        "tests": [
+          3,
+          6,
+          9
+        ],
+        "review": [
+          2,
+          3,
+          5
+        ],
+        "coordination": [
+          1,
+          1,
+          2
+        ]
+      },
+      "reason": "Exemple fictif : sortir une logique métier d’un controller et ajouter tests."
+    },
+    {
+      "id": "L-02",
+      "kind": "correction",
+      "findings": [
+        "TD-web-001"
+      ],
+      "depends_on": [],
+      "phases": {
+        "analysis": [
+          1,
+          2,
+          3
+        ],
+        "implementation": [
+          2,
+          4,
+          6
+        ],
+        "tests": [
+          2,
+          3,
+          5
+        ],
+        "review": [
+          1,
+          2,
+          3
+        ],
+        "coordination": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reason": "Exemple fictif : protéger deux formulaires de la double soumission."
+    },
+    {
+      "id": "S-01",
+      "kind": "spike",
+      "findings": [
+        "INV-01"
+      ],
+      "depends_on": [],
+      "phases": {
+        "analysis": [
+          2,
+          3,
+          5
+        ],
+        "implementation": [
+          0,
+          0,
+          0
+        ],
+        "tests": [
+          0,
+          0,
+          0
+        ],
+        "review": [
+          1,
+          1,
+          2
+        ],
+        "coordination": [
+          0,
+          1,
+          1
+        ]
+      },
+      "reason": "Obtenir un contrat antérieur et vérifier les ruptures."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "profile": "generic",
+  "enabled_policy_rules": [],
+  "adopted_advice_rules": [],
+  "weights": {},
+  "coverage_threshold_percent": 80,
+  "hours_per_person_day": 7,
+  "angular_historical_minimum": 17,
+  "angular_initial_budget_kb": {
+    "warning": 500,
+    "error": 800
+  },
+  "analysis_mode": "read-only",
+  "exclude": [
+    ".git",
+    "node_modules",
+    "target",
+    "build",
+    "dist",
+    "vendor",
+    "generated",
+    ".env*",
+    "*.pem",
+    "*.key"
+  ],
+  "business_criticality": "unknown",
+  "model_scenarios": {
+    "legacy": "modèle ancien ou limité, contexte et outils restreints",
+    "recent": "modèle récent et performant en code, contexte suffisant et outils autorisés"
+  }
+}
